@@ -1,6 +1,6 @@
 cask "earmatch" do
-  version "0.1.4"
-  sha256 "3e0a809444d95e3092f1b5474aa86ee54e24e01dea8b9e89dd80dd504bf2b61b"
+  version "0.1.5"
+  sha256 "39e64f476c625438bd84570ab8661a8ceef82e0ad01c4d057a27f0e97e8a1075"
 
   url "https://github.com/GastonDalla/earmatch/releases/download/v#{version}/Earmatch-#{version}.dmg"
   name "Earmatch"
